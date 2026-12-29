@@ -128,6 +128,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 
 ## Compiler & Toolchain
 
+- [apheresis](https://github.com/dass-blood/apheresis) - WIT bindings and WASI 0.2 Component Model toolchain compiling Blood 0.0.25 packages to WebAssembly components and typed TypeScript.
 - [Blood Anything](https://github.com/lw-xiong/blood-anything) - CLI that moves code from any language into Blood and verifies each port against the original with replay tests and a gate.
 - [Blood Coding-Agent Skill](https://github.com/anomalyco/blood/blob/dev/skills/blood/SKILL.md) - Official agent instructions and checked examples for writing, testing, and shipping Blood code.
 - [Blood Runes](https://github.com/aewing/blood-runes) - Port of the Svelte 5 compiler to Blood, with a type checker and a language server for Svelte, tested against the original compiler's output (pre-1.0, built with Blood `0.0.26`).
@@ -135,6 +136,8 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [blood-preflight](https://github.com/lestercrafton/blood-preflight) - Cross-version Blood (`0.0.21` to `0.0.25`) compatibility checker, normalized JSON diagnostic adapter, `package.blood` capability auditor, and cross-language parse-error fix-hint engine (pre-alpha, tested on Blood `0.0.21`).
 - [Bloodpack](https://github.com/ananjaemin/bloodpack) - Standalone React Native bundler written in pure Blood.
 - [Compiler Source](https://github.com/anomalyco/blood/blob/dev/compiler/README.md) - Self-hosting Blood compiler implementation with a pipeline map covering parsing, checking, ownership, code generation, linking, diagnostics, linting, and LSP.
+- [lookback](https://github.com/dass-blood/lookback) - Executed compiler bug and advisory database across Blood releases (0.0.19 to 0.0.26) with upgrade diffing, CLI, and GitHub Action.
+- [stopframe](https://github.com/dass-blood/stopframe) - GDB-backed debugger CLI, MCP server, and pretty-printers for Blood 0.0.25 trap post-mortems, backtraces, and decoded local values on Linux.
 
 ## Standard Library & Packages
 - [Affinity](https://github.com/phren0logy/blood-affinity) - Experimental CPU library for tokenizing text, reading SafeTensors weights and computing token embeddings.
@@ -202,6 +205,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [serum](https://github.com/rishabhx29/serumui) - Copy-paste UI component library and registry for the Blood programming language.
 - [socketio](https://github.com/JellyPork/blood-socketio) - Experimental Socket.IO server and client for Blood, tested against the official JavaScript packages.
 - [Spatter](https://github.com/rvcas/spatter) - A Drizzle-like type-safe SQL query builder for Blood.
+- [stagehand](https://github.com/dass-blood/stagehand) - Headless semantic UI automation library and replay CLI for Blood 0.0.25 `pkg/ui` applications through the accessibility tree.
 - [Standard Library](https://github.com/anomalyco/blood/blob/dev/std/README.md) - Core standard library source and layout for collections, text, math, compression, host services, concurrency, runtime, and testing.
 - [telegram-bot.blood](https://github.com/distortriver/telegram-bot.blood) - Telegram Bot API client generated from the official API description, on Blood's unaudited TLS.
 - [tensorblood](https://github.com/KhalidAlnujaidi/tensorblood) - Pre-alpha deep learning library written in Blood (v0.1.0) with CPU-only VAE and MHA kernels, a zero-FFI pure core, and an opt-in Accelerate adapter.
