@@ -263,6 +263,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [Sanguicord](https://github.com/orkuhh/sanguicord) - Modular Discord API v10 library for Blood with typed events, native transport, and interactive offline docs.
 - [Scarlet](https://github.com/harvatechs/scarlet) - Web framework for Blood with server-rendered HTML, typed file-based routing, and opt-in WebAssembly islands.
 - [Sera](https://github.com/m-srk/sera) - Serialization library that reads and writes one Blood type as JSON, TOML, YAML, MessagePack or CBOR.
+- [serotype](https://github.com/dass-blood/serotype) - Experimental, unaudited OpenID Connect library for Blood, with Relying Party and OpenID Provider support, JOSE, JWT, JWE, and FAPI 2.0.
 - [serum](https://github.com/rishabhx29/serumui) - Copy-paste UI component library and registry for the Blood programming language.
 - [socketio](https://github.com/JellyPork/blood-socketio) - Experimental Socket.IO server and client for Blood, tested against the official JavaScript packages.
 - [Spatter](https://github.com/rvcas/spatter) - A Drizzle-like type-safe SQL query builder for Blood.
