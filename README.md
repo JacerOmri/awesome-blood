@@ -147,6 +147,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [run-blood](https://github.com/jakiestfu/run-blood) - Compiles Blood to WebAssembly in the browser from HTML script tags or ahead of time with Node and Vite.
 - [setup-blood](https://github.com/jnjolstad/setup-blood) - GitHub Action and CLI that install a checksum-verified Blood compiler from a project pin and generate a CI matrix.
 - [skillmatch](https://github.com/jnjolstad/skillmatch) - CLI that synchronizes a project's coding-agent skill with its pinned Blood compiler and fails checks when the copy is stale.
+- [stopframe](https://github.com/dass-blood/stopframe) - GDB-backed debugger CLI, MCP server, and pretty-printers for Blood 0.0.25 trap post-mortems, backtraces, and decoded local values on Linux.
 - [vite-plugin-blood](https://github.com/blazee5/vite-plugin-blood) - Vite plugin that imports `.blood` files from TypeScript, compiling them to WebAssembly and generating type declarations.
 
 ## Standard Library & Packages
