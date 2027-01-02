@@ -144,6 +144,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [errpath](https://github.com/jagreehal/errpath-blood) - CLI that draws the error paths of Blood functions as statecharts, one chart per function, and traces an error through calls to where it starts.
 - [flakecraft](https://github.com/jnjolstad/flakecraft) - Nix flake and CLI that provide a pinned Blood compiler with Clang and wasm-ld through nix develop or nix run.
 - [Freshblood](https://github.com/Thorx373/freshblood) - GitHub Action that updates a Blood project to each new release with `blood rewrite`, runs its checks and tests, and opens a pull request reporting the result.
+- [lookback](https://github.com/dass-blood/lookback) - Executed compiler bug and advisory database across Blood releases (0.0.19 to 0.0.26) with upgrade diffing, CLI, and GitHub Action.
 - [run-blood](https://github.com/jakiestfu/run-blood) - Compiles Blood to WebAssembly in the browser from HTML script tags or ahead of time with Node and Vite.
 - [setup-blood](https://github.com/jnjolstad/setup-blood) - GitHub Action and CLI that install a checksum-verified Blood compiler from a project pin and generate a CI matrix.
 - [skillmatch](https://github.com/jnjolstad/skillmatch) - CLI that synchronizes a project's coding-agent skill with its pinned Blood compiler and fails checks when the copy is stale.
