@@ -334,6 +334,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [sonora](https://github.com/tedin7/sonora) - Pure-Blood zero-I/O Gemini Live API wire codec, Hibernate/Resume state machine, and budget meter.
 - [Spatter](https://github.com/rvcas/spatter) - A Drizzle-like type-safe SQL query builder for Blood.
 - [squillo](https://github.com/tedin7/squillo) - Pre-alpha pure-Blood Web Push library implementing RFC 8291 (`aes128gcm`) and RFC 8292 (VAPID), built on Blood's unaudited cryptography and TLS.
+- [stagehand](https://github.com/dass-blood/stagehand) - Headless semantic UI automation library and replay CLI for Blood 0.0.25 `pkg/ui` applications through the accessibility tree.
 - [Standard Library](https://github.com/anomalyco/blood/blob/dev/std/README.md) - Core standard library source and layout for collections, text, math, compression, host services, concurrency, runtime, and testing.
 - [stdnum](https://github.com/commondevelopernp/blood-stdnum) - Native Blood port of python-stdnum for parsing, validating and formatting standard numbers and codes.
 - [striscia](https://github.com/tedin7/striscia) - Pure-Blood EAN-13, EAN-8, UPC-A, Code 128, and GS1-128 barcode encoder with SVG and bitmap output and a WebAssembly target.
